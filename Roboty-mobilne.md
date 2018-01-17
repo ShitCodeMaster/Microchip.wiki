@@ -10,6 +10,8 @@ Każdy robot, niezależnie od stopnia skomplikowania, składa się z określonyc
 
 - elementy logiki sterującej, czyli układy zapewniające sterowanie napędami robota na podstawie informacji z sensorów, programu sterującego i poleceń operatora
 
+
 Systemu tego typu często opisywane są przez tak zwane warstwy abstrakcji. Jest to pojęcie opisującej kolejne poziomy złożoności urządzenia. 
 
 
+[Sterowanie silników](https://github.com/ShitCodeMaster/Microchip/wiki/Sterowanie-silnikow)
