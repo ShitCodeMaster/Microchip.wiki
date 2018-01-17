@@ -2,6 +2,7 @@ Dotarłeś na stronę nieoficjalnej bazy wiedzy KNMicrochip. Jest to mniej więc
 
 Linki do reszty 
 
+[Z czego składa się robot?](https://github.com/ShitCodeMaster/Microchip/wiki/Roboty-mobilne "In progress")
 
 [Kurs C++](https://github.com/SteelPh0enix/KursCPP/wiki "YAY!")
 
