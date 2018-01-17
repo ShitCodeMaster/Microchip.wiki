@@ -1,0 +1,1 @@
+Łazik marsjański Orion zbudowany na Politechnice Lubelskiej posiada budowę modułową z podziałem na łatwo wyróżnialne warstwy abstrakcji. 
